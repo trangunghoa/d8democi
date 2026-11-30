@@ -13,14 +13,15 @@
         "php": ">=7.3",
         "composer/installers": "^1.9",
         "cweagans/composer-patches": "^1.7",
-        "drupal/config_direct_save": "^1.1",
-        "drupal/core-composer-scaffold": "^8.9",
-        "drupal/core-recommended": "^8.9",
-        "drupal/devel": "^1.2",
-        "drupal/pathauto": "^1.8",
-        "drupal/simple_block": "^1.3",
-        "drush/drush": "^10.6",
-        "pantheon-systems/drupal-integrations": "^8"
+        "drupal/bootstrap": "^3.26",
+        "drupal/config_direct_save": "^2.1",
+        "drupal/core-composer-scaffold": "^9.5",
+        "drupal/core-recommended": "^9.5",
+        "drupal/devel": "^4.1",
+        "drupal/pathauto": "^1.11",
+        "drupal/simple_block": "^1.5",
+        "drush/drush": "^11",
+        "pantheon-systems/drupal-integrations": "^9"
     },
     "require-dev": {},
     "conflict": {
