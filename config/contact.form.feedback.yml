@@ -1,4 +1,4 @@
-uuid: fb58c0e1-946e-416f-afc1-99d73a54892b
+uuid: 40e74a23-9769-4d0e-847b-6233e87e123d
 langcode: en
 status: true
 dependencies: {  }
@@ -7,7 +7,7 @@ _core:
 id: feedback
 label: 'Website feedback'
 recipients:
-  - trangunghoa@gmail.com
+  - admin@example.com
 reply: ''
 weight: 0
 message: 'Your message has been sent.'

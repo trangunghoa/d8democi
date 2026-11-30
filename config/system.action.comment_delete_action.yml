@@ -1,4 +1,4 @@
-uuid: b11499cf-8cdf-4527-aeb3-69f5a205e8cd
+uuid: faea4a26-fce8-4eb1-843d-1ed1d6259b9b
 langcode: en
 status: true
 dependencies:
@@ -9,5 +9,5 @@ _core:
 id: comment_delete_action
 label: 'Delete comment'
 type: comment
-plugin: comment_delete_action
+plugin: 'entity:delete_action:comment'
 configuration: {  }

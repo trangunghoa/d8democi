@@ -1,4 +1,4 @@
-uuid: 0d05a0b8-40bb-4f9a-9f08-fd9d8f1590d2
+uuid: 80b218cb-f0d7-4061-bc85-bd4bc79673d0
 langcode: en
 status: true
 dependencies:
@@ -27,4 +27,6 @@ content:
   links:
     weight: 101
     region: content
+    settings: {  }
+    third_party_settings: {  }
 hidden: {  }
