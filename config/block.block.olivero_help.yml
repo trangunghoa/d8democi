@@ -1,17 +1,17 @@
-uuid: 4eef1f2b-336c-4b14-bc02-6a1c2a5f6ab3
+uuid: f7834bd2-41cd-446d-b176-a98117ed673f
 langcode: en
 status: true
 dependencies:
   module:
     - help
   theme:
-    - bartik
+    - olivero
 _core:
-  default_config_hash: 8I8iACSa0sKO3k3jlvUG1ge52rfcKX7USJAQYnzuBgg
-id: bartik_help
-theme: bartik
-region: content
-weight: -30
+  default_config_hash: VfPFqqxfkomud5CO8DUijw85QIl9GIxh_nIxLOYESxg
+id: olivero_help
+theme: olivero
+region: content_above
+weight: 0
 provider: null
 plugin: help_block
 settings:

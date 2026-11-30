@@ -136,7 +136,7 @@ function wellcare_theme_suggestions_user_alter(array &$suggestions, array $vars,
  */
 function wellcare_theme_registry_alter(&$theme_registry) {
   if (isset($theme_registry['page__simplelogin'])) {
-    $path = drupal_get_path('theme', 'wellcare');
+    $path = \Drupal::service('extension.list.theme')->getPath('wellcare');
     $theme_registry['page__simplelogin']['path'] = $path . '/templates/layout';
   }
 }

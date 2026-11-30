@@ -1,15 +1,15 @@
-uuid: 8fc845bd-6aa4-4e40-87e3-6f5c7e6917f4
+uuid: 02f90700-9ca9-42ad-a2c2-61edbf7b3f62
 langcode: en
 status: true
 dependencies:
   module:
     - system
   theme:
-    - seven
+    - olivero
 _core:
-  default_config_hash: YRY68JWkaUiGeZlWMv1nzeIgDm0ZZwXYgpqUpLFzwAY
-id: seven_content
-theme: seven
+  default_config_hash: erQSEZF2XUjNmgTl0uNRBzmg18ZGXwUcw2FhApoeuHk
+id: olivero_content
+theme: olivero
 region: content
 weight: 0
 provider: null
