@@ -1,4 +1,4 @@
-uuid: c048fbe2-3891-4890-8dcc-013a46e8536d
+uuid: 3096f36a-123a-429e-bedf-80edf4cc005d
 langcode: en
 status: true
 dependencies:
@@ -18,15 +18,23 @@ content:
   account:
     weight: -10
     region: content
+    settings: {  }
+    third_party_settings: {  }
   contact:
     weight: 5
     region: content
+    settings: {  }
+    third_party_settings: {  }
   language:
     weight: 0
     region: content
+    settings: {  }
+    third_party_settings: {  }
   timezone:
     weight: 6
     region: content
+    settings: {  }
+    third_party_settings: {  }
   user_picture:
     type: image_image
     settings:

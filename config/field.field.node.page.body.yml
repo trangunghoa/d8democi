@@ -1,4 +1,4 @@
-uuid: 3982c7c8-4c34-4312-9a24-74ac6e41429b
+uuid: 2592a5fd-d5c0-4af6-9c8c-2801cb926b42
 langcode: en
 status: true
 dependencies:
@@ -21,4 +21,5 @@ default_value: {  }
 default_value_callback: ''
 settings:
   display_summary: true
+  required_summary: false
 field_type: text_with_summary

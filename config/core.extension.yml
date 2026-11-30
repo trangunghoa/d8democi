@@ -2,16 +2,17 @@ module:
   automated_cron: 0
   big_pipe: 0
   block: 0
+  block_content: 0
   breakpoint: 0
   ckeditor: 0
   color: 0
   comment: 0
   config: 0
-  config_direct_save: 0
   contact: 0
   contextual: 0
   datetime: 0
   dblog: 0
+  devel: 0
   dynamic_page_cache: 0
   editor: 0
   field: 0
@@ -27,11 +28,11 @@ module:
   options: 0
   page_cache: 0
   path: 0
+  path_alias: 0
   quickedit: 0
   rdf: 0
   search: 0
   shortcut: 0
-  simple_block: 0
   system: 0
   taxonomy: 0
   text: 0

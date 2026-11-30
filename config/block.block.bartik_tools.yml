@@ -1,4 +1,4 @@
-uuid: 248f2137-f829-4e37-812f-006d66a6499d
+uuid: 77773781-0874-4c3c-8e85-398765912a92
 langcode: en
 status: true
 dependencies:
@@ -23,4 +23,5 @@ settings:
   label_display: visible
   level: 1
   depth: 0
+  expand_all_items: false
 visibility: {  }

@@ -1,4 +1,4 @@
-uuid: c6d61dbb-c4df-4e6b-b6a5-6180058d71da
+uuid: a0b95abf-27dc-4a64-bf0a-748880d6e664
 langcode: en
 status: true
 dependencies: {  }
@@ -7,5 +7,4 @@ _core:
 name: Tags
 vid: tags
 description: 'Use tags to group articles on similar topics into categories.'
-hierarchy: 0
 weight: 0

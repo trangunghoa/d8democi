@@ -1,4 +1,4 @@
-uuid: f5442d27-45bb-4a17-96d0-5bd95be1b885
+uuid: 641d6080-a3e1-4451-be5d-dd9795e582cd
 langcode: en
 status: true
 dependencies:
@@ -18,6 +18,8 @@ content:
   member_for:
     weight: 5
     region: content
+    settings: {  }
+    third_party_settings: {  }
   user_picture:
     type: image
     weight: 0

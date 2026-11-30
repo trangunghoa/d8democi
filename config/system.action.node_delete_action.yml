@@ -1,4 +1,4 @@
-uuid: 808c541e-ae4d-418f-8f3c-058f79123d40
+uuid: ae184773-0438-4a10-bfb7-8183be970d72
 langcode: en
 status: true
 dependencies:
@@ -9,5 +9,5 @@ _core:
 id: node_delete_action
 label: 'Delete content'
 type: node
-plugin: node_delete_action
+plugin: 'entity:delete_action:node'
 configuration: {  }
