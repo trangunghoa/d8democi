@@ -1,0 +1,22 @@
+uuid: 5d493502-464d-4cf6-b320-ed36e2f5f943
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - solo
+_core:
+  default_config_hash: IJxkoJTRnEKkx3kvJLdscJSikSErRv3irwydbZ27oWM
+id: solo_breadcrumbs
+theme: solo
+region: breadcrumb
+weight: -100
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: Breadcrumbs
+  label_display: '0'
+  provider: system
+visibility: {  }

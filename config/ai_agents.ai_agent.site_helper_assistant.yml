@@ -1,0 +1,26 @@
+uuid: 971c5793-5ead-4584-a5e7-621159d957d2
+langcode: en
+status: true
+dependencies: {  }
+id: site_helper_assistant
+label: 'Site Helper Assistant'
+description: 'you can read all public content, taxonomy.'
+system_prompt: "You answer visitors' questions about Wellcare's services. Be short and friendly."
+secured_system_prompt: null
+tools:
+  'ai_agents::ai_agent::content_type_agent_triage': true
+  'ai_agents::ai_agent::field_agent_triage': true
+  'ai_agents::ai_agent::taxonomy_agent_config': true
+tool_settings: {  }
+orchestration_agent: true
+triage_agent: false
+max_loops: 3
+max_loops_message: null
+default_information_tools: null
+tool_usage_limits: {  }
+exclude_users_role: false
+masquerade_roles: {  }
+structured_output_enabled: null
+structured_output_schema: null
+hostname_filter_disabled: null
+guardrail_set: null

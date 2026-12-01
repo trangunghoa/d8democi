@@ -1,0 +1,13 @@
+uuid: 43b4db45-55d5-4606-98ee-3c7b65bb7e08
+langcode: en
+status: true
+dependencies:
+  enforced:
+    theme:
+      - solo
+_core:
+  default_config_hash: JQB4qj0LQT8T2CO1mzne5eFXQ1I1oEUwXQsLv0FaLsk
+id: solo_date_l
+label: 'Solo Date Long'
+locked: false
+pattern: 'g:i A T, D F d, o'

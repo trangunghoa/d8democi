@@ -1,0 +1,22 @@
+uuid: 26b038f6-54bc-4b3b-a774-c45833f5c8a4
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - solo
+_core:
+  default_config_hash: XZfrZZug8_A3wO-LPS0D3Ewr_IPBYJ7fMbJB50tfO68
+id: solo_powered
+theme: solo
+region: footer_menu
+weight: -6
+provider: null
+plugin: system_powered_by_block
+settings:
+  id: system_powered_by_block
+  label: 'Powered by Drupal'
+  label_display: '0'
+  provider: system
+visibility: {  }
