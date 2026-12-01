@@ -10,17 +10,19 @@
         }
     ],
     "require": {
-        "php": ">=7.3",
-        "composer/installers": "^1.9",
+        "php": ">=8.1",
+        "composer/installers": "^2.0",
         "cweagans/composer-patches": "^1.7",
-        "drupal/config_direct_save": "^1.1",
-        "drupal/core-composer-scaffold": "^8.9",
-        "drupal/core-recommended": "^8.9",
-        "drupal/devel": "^1.2",
-        "drupal/pathauto": "^1.8",
-        "drupal/simple_block": "^1.3",
-        "drush/drush": "^10.6",
-        "pantheon-systems/drupal-integrations": "^8"
+        "drupal/bootstrap": "^3.45",
+        "drupal/classy": "^2.0",
+        "drupal/config_direct_save": "^3.0",
+        "drupal/core-composer-scaffold": "^11.4",
+        "drupal/core-recommended": "^11.4",
+        "drupal/devel": "^5.4",
+        "drupal/pathauto": "^1.14",
+        "drupal/simple_block": "^1.7",
+        "drush/drush": "^13",
+        "pantheon-systems/drupal-integrations": "^11"
     },
     "require-dev": {},
     "conflict": {
@@ -102,15 +104,13 @@
         "preferred-install": "dist",
         "sort-packages": true,
         "platform": {
-            "php": "7.4"
+            "php": "8.3"
         },
         "allow-plugins": {
             "composer/installers": true,
             "cweagans/composer-patches": true,
-            "drupal/core-composer-scaffold": true
-        },
-        "audit": {
-            "block-insecure": false
+            "drupal/core-composer-scaffold": true,
+            "symfony/runtime": true
         },
         "optimize-autoloader": true
     }

@@ -11,8 +11,4 @@ global-scripts:
     js/script.js: {}
   dependencies:
     - core/jquery
-    - core/domready
-    - core/modernizr
     - core/drupal
-    - core/jquery.once
-    - core/picturefill
