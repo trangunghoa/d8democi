@@ -2,7 +2,7 @@ name: Wellcare
 type: theme
 base theme: classy
 description: 'Wellcare theme - A Drupal 8 theme with patternLab style guide.'
-core_version_requirement: ^9 || ^10
+core_version_requirement: ^10 || ^11
 
 libraries:
   - wellcare/global-styling
