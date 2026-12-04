@@ -1,0 +1,22 @@
+uuid: 38184a72-7794-43bc-99b6-eae405119b3f
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - solo
+_core:
+  default_config_hash: q4vhRqioFTSLqZkh7D3wOdDR-TNVl1FMFav5tlQPACc
+id: solo_content
+theme: solo
+region: content
+weight: 4
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

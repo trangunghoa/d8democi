@@ -1,0 +1,22 @@
+uuid: e9e72471-2a80-4733-b9d0-f9416dc7b53c
+langcode: en
+status: true
+dependencies:
+  theme:
+    - solo
+_core:
+  default_config_hash: 7Wjb9MBb1i56mlePS6_1ZgU-5iuMNys3CfWTsaqqpfo
+id: solo_local_tasks
+theme: solo
+region: content
+weight: 0
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {  }

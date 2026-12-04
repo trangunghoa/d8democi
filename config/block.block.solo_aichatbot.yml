@@ -1,0 +1,32 @@
+uuid: df2fa871-b70d-452f-a5f7-4db16ca6f416
+langcode: en
+status: true
+dependencies:
+  module:
+    - ai_chatbot
+  theme:
+    - solo
+id: solo_aichatbot
+theme: solo
+region: sidebar_second
+weight: 0
+provider: null
+plugin: ai_chatbot_block
+settings:
+  id: ai_chatbot_block
+  label: 'AI Chatbot'
+  label_display: visible
+  provider: ai_chatbot
+  ai_assistant: site_helper_assistant
+  bot_name: 'Generic Chatbot'
+  bot_image: /core/misc/druplicon.png
+  use_username: 1
+  default_username: User
+  use_avatar: 1
+  default_avatar: /core/misc/favicon.ico
+  first_message: 'Hello! How can I help you today?'
+  stream: 1
+  toggle_state: remember
+  output_type: markdown
+  show_structured_results: false
+visibility: {  }

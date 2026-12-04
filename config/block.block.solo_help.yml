@@ -1,0 +1,22 @@
+uuid: c418de57-512f-4cd9-b9ee-8f3af2ffaa04
+langcode: en
+status: true
+dependencies:
+  module:
+    - help
+  theme:
+    - solo
+_core:
+  default_config_hash: LGJGe-DYcbB0SKNDqFWtxewDZGWfXDIvqxKWyYw9S3k
+id: solo_help
+theme: solo
+region: content
+weight: 3
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

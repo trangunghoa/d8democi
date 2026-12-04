@@ -1,0 +1,23 @@
+uuid: 3c459ce9-a1e5-4923-8176-6366bee1ef1c
+langcode: en
+status: true
+dependencies:
+  module:
+    - search
+  theme:
+    - solo
+_core:
+  default_config_hash: '-uBUhgGLkUTF0OZkydDUtCfmI7q1m5IxxsCoPDej5uw'
+id: solo_search
+theme: solo
+region: sidebar_second
+weight: -1
+provider: null
+plugin: search_form_block
+settings:
+  id: search_form_block
+  label: Search
+  label_display: '0'
+  provider: search
+  page_id: null
+visibility: {  }
