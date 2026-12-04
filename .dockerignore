@@ -1,0 +1,32 @@
+# VCS / local tooling
+.git
+.ddev
+.idea
+.circleci
+.DS_Store
+**/node_modules
+**/.npm
+
+# Rebuilt by composer inside the image
+vendor
+web/core
+web/modules/contrib
+web/themes/contrib
+web/profiles/contrib
+drush/contrib
+
+# Runtime state and local-only settings: never bake into the image
+web/sites/default/files
+web/sites/*/settings.local.php
+web/sites/simpletest
+sites
+*.sql
+*.sql.gz
+*.log
+
+# Stray local files
+Untitled
+*.diff
+composer.json.8.9
+Dockerfile
+.dockerignore
